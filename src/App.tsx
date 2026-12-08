@@ -1,12 +1,10 @@
-import Link from "next/link";
-
 const links = [
-  { label: "Email", href: "mailto:contact@christianarmstrong.co.uk" },
-  { label: "LinkedIn", href: "https://www.linkedin.com/in/chrisarmo/" },
-  { label: "Instagram", href: "https://www.instagram.com/christianrhymes/" },
-];
+  { label: 'Email', href: 'mailto:contact@christianarmstrong.co.uk' },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/chrisarmo/' },
+  { label: 'Instagram', href: 'https://www.instagram.com/christianrhymes/' },
+]
 
-export default function Home() {
+export default function App() {
   return (
     <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col justify-center px-6 py-24">
       <p className="mb-3 text-sm font-medium uppercase tracking-widest text-neutral-500">Christian Armstrong</p>
@@ -26,8 +24,9 @@ export default function Home() {
         ))}
       </ul>
       <footer className="mt-24 text-sm text-neutral-500">
-        © Christian Armstrong · <Link href="/privacy-policy" className="hover:underline">Privacy policy</Link>
+        © Christian Armstrong {new Date().getFullYear()} ·{' '}
+        <a href="privacy-policy/" className="hover:underline">Privacy policy</a>
       </footer>
     </main>
-  );
+  )
 }
